@@ -1,0 +1,29 @@
+[
+  {"page":1,"pages":1,"per_page":50,"total":3,"sourceid":null,"lastupdated":"2024-09-19"},
+  [
+    {
+      "id":"USA","iso2Code":"US","name":"Estados Unidos","capitalCity":"Washington D.C.",
+      "longitude":"-77.032","latitude":"38.8895",
+      "region":{"id":"NAC","iso2code":"XU","value":"América del Norte"},
+      "adminregion":{"id":"","iso2code":"","value":""},
+      "incomeLevel":{"id":"HIC","iso2code":"XD","value":"Ingreso alto"},
+      "lendingType":{"id":"LNX","iso2code":"XX","value":"No clasificado"}
+    },
+    {
+      "id":"WLD","iso2Code":"1W","name":"Mundo","capitalCity":"",
+      "longitude":"","latitude":"",
+      "region":{"id":"NA","iso2code":"NA","value":"Agregados"},
+      "adminregion":{"id":"","iso2code":"","value":""},
+      "incomeLevel":{"id":"NA","iso2code":"NA","value":"Agregados"},
+      "lendingType":{"id":"","iso2code":"","value":"Agregados"}
+    },
+    {
+      "id":"FRA","iso2Code":"FR","name":"Francia","capitalCity":"París",
+      "longitude":"2.35097","latitude":"48.8566",
+      "region":{"id":"ECS","iso2code":"Z7","value":"Europa y Asia central"},
+      "adminregion":{"id":"","iso2code":"","value":""},
+      "incomeLevel":{"id":"HIC","iso2code":"XD","value":"Ingreso alto"},
+      "lendingType":{"id":"LNX","iso2code":"XX","value":"No clasificado"}
+    }
+  ]
+]

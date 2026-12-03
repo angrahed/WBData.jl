@@ -1,0 +1,9 @@
+[
+  {"page":1,"pages":1,"per_page":50,"total":4,"sourceid":"2","lastupdated":"2024-09-19"},
+  [
+    {"indicator":{"id":"X","value":"x"},"country":{"id":"ZZ","value":"Atlantis"},"countryiso3code":"ZZZ","date":"2020","value":1,"unit":"","obs_status":"","decimal":0},
+    {"indicator":{"id":"X","value":"x"},"country":{"id":"US","value":"United States"},"countryiso3code":"USA","date":"2020","value":2,"unit":"","obs_status":"","decimal":0},
+    {"indicator":{"id":"X","value":"x"},"country":{"id":"YY","value":"Lemuria"},"countryiso3code":"YYY","date":"2020","value":3,"unit":"","obs_status":"","decimal":0},
+    {"indicator":{"id":"X","value":"x"},"country":{"id":"FR","value":"France"},"countryiso3code":"FRA","date":"2020","value":4,"unit":"","obs_status":"","decimal":0}
+  ]
+]

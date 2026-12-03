@@ -1,0 +1,35 @@
+[
+  {"page":1,"pages":1,"per_page":50,"total":5,"sourceid":null,"lastupdated":"2024-09-19"},
+  [
+    {
+      "id":"A.TOPIC1","name":"Arable land","unit":"",
+      "source":{"id":"2","value":"World Development Indicators"},
+      "sourceNote":"","sourceOrganization":"",
+      "topics":[{"id":"1","value":"Agriculture & Rural Development"}]
+    },
+    {
+      "id":"B.TOPIC11","name":"Poverty headcount","unit":"",
+      "source":{"id":"2","value":"World Development Indicators"},
+      "sourceNote":"","sourceOrganization":"",
+      "topics":[{"id":"11","value":"Poverty"}]
+    },
+    {
+      "id":"C.TOPIC10","name":"Price level","unit":"",
+      "source":{"id":"71","value":"International Comparison Program (ICP) 2005"},
+      "sourceNote":"","sourceOrganization":"",
+      "topics":[{"id":"10","value":"Social Protection & Labor"},{"id":"19","value":"Climate Change"}]
+    },
+    {
+      "id":"D.TOPIC4","name":"School enrolment","unit":"",
+      "source":{"id":"12","value":"Education Statistics"},
+      "sourceNote":"","sourceOrganization":"",
+      "topics":[{"id":"4","value":"Education"},{"id":"14","value":"Science & Technology"}]
+    },
+    {
+      "id":"E.TOPIC14","name":"Research spending","unit":"",
+      "source":{"id":"12","value":"Education Statistics"},
+      "sourceNote":"","sourceOrganization":"",
+      "topics":[{"id":"14","value":"Science & Technology"}]
+    }
+  ]
+]

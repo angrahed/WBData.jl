@@ -1,0 +1,13 @@
+[
+  {"page":1,"pages":1,"per_page":50,"total":1,"sourceid":null,"lastupdated":"2024-09-19"},
+  [
+    {
+      "id":"XKX","iso2Code":"XK","name":"Kosovo","capitalCity":"Pristina",
+      "longitude":"21.166","latitude":"42.667",
+      "region":{"id":"ECS","iso2code":"Z7","value":"Europe & Central Asia"},
+      "adminregion":{"id":"ECA","iso2code":"7E","value":"Europe & Central Asia (excluding high income)"},
+      "incomeLevel":{"id":"UMC","iso2code":"XT","value":"Upper middle income"},
+      "lendingType":{"id":"IBD","iso2code":"XF","value":"IBRD"}
+    }
+  ]
+]

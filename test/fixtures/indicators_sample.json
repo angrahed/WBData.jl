@@ -1,0 +1,23 @@
+[
+  {"page":1,"pages":1,"per_page":50,"total":2,"sourceid":"2","lastupdated":"2024-09-19"},
+  [
+    {
+      "id":"SP.POP.TOTL",
+      "name":"Population, total",
+      "unit":"",
+      "source":{"id":"2","value":"World Development Indicators"},
+      "sourceNote":"Total population is based on the de facto definition of population.",
+      "sourceOrganization":"(1) United Nations Population Division.",
+      "topics":[{"id":"19","value":"Climate Change"},{"id":"8","value":"Health"}]
+    },
+    {
+      "id":"NY.GDP.MKTP.CD",
+      "name":"GDP (current US$)",
+      "unit":"",
+      "source":{"id":"2","value":"World Development Indicators"},
+      "sourceNote":"GDP at purchaser's prices is the sum of gross value added.",
+      "sourceOrganization":"World Bank national accounts data.",
+      "topics":[{"id":"3","value":"Economy & Growth"}]
+    }
+  ]
+]

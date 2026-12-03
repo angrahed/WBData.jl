@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">WBData.jl</title>
+  <desc id="desc">A globe whose parallels run on to the right as the rules of a table. Each row of the table is a country and holds that country's series of an indicator, one bar per year: data from the World Bank, fetched by country and year into a table.</desc>
+  <!-- Written by docs/make_logo.jl; change the numbers there. -->
+  <!-- The globe. -->
+  <circle cx="168" cy="256" r="140" fill="#E4EAFB"/>
+  <g fill="none" stroke="#4063D8" stroke-width="7">
+    <path d="M168 116A82.3 140 0 0 0 168 396"/>
+    <path d="M168 116A9.8 140 0 0 1 168 396"/>
+    <path d="M168 116A97.3 140 0 0 1 168 396"/>
+  </g>
+  <!-- Parallels, which become the table's rules, and the table's top and bottom. -->
+  <path d="M36.0 209.3H490 M168 116H490 M36.0 302.7H490 M168 396H490" stroke="#4063D8" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="168" cy="256" r="140" fill="none" stroke="#4063D8" stroke-width="16"/>
+  <!-- One row per country: an indicator by year. -->
+  <g fill="#CB3C33">
+    <rect x="335" y="169.1" width="32" height="28.7" rx="5"/>
+    <rect x="376" y="158.2" width="32" height="39.6" rx="5"/>
+    <rect x="417" y="147.3" width="32" height="50.6" rx="5"/>
+    <rect x="458" y="129.5" width="32" height="68.3" rx="5"/>
+  </g>
+  <g fill="#389826">
+    <rect x="335" y="226.2" width="32" height="64.9" rx="5"/>
+    <rect x="376" y="242.0" width="32" height="49.2" rx="5"/>
+    <rect x="417" y="236.5" width="32" height="54.7" rx="5"/>
+    <rect x="458" y="251.5" width="32" height="39.6" rx="5"/>
+  </g>
+  <g fill="#9558B2">
+    <rect x="335" y="359.9" width="32" height="24.6" rx="5"/>
+    <rect x="376" y="342.1" width="32" height="42.4" rx="5"/>
+    <rect x="417" y="350.3" width="32" height="34.2" rx="5"/>
+    <rect x="458" y="325.7" width="32" height="58.8" rx="5"/>
+  </g>
+</svg>

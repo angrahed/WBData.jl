@@ -1,0 +1,7 @@
+[
+  {"page":1,"pages":1,"per_page":50,"total":2,"sourceid":"2","lastupdated":"2024-09-19"},
+  [
+    {"indicator":{"id":"SP.POP.TOTL","value":"Population, total"},"country":{"id":"US","value":"United States"},"countryiso3code":"USA","date":"","value":null,"unit":"","obs_status":"","decimal":0},
+    {"indicator":{"id":"SP.POP.TOTL","value":"Population, total"},"country":{"id":"US","value":"United States"},"countryiso3code":"USA","date":"2021","value":332031554,"unit":"","obs_status":"","decimal":0}
+  ]
+]

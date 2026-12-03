@@ -1,0 +1,7 @@
+[
+  {"page":1,"pages":1,"per_page":50,"total":2,"sourceid":"15","lastupdated":"2024-09-19"},
+  [
+    {"indicator":{"id":"DPANUSSPB","value":"Some quarterly indicator"},"country":{"id":"US","value":"United States"},"countryiso3code":"USA","date":"2020Q1","value":1.23,"unit":"","obs_status":"","decimal":2},
+    {"indicator":{"id":"DPANUSSPB","value":"Some quarterly indicator"},"country":{"id":"US","value":"United States"},"countryiso3code":"USA","date":"2020Q2","value":1.30,"unit":"","obs_status":"","decimal":2}
+  ]
+]

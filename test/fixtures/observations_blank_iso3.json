@@ -1,0 +1,9 @@
+[
+  {"page":1,"pages":1,"per_page":50,"total":4,"sourceid":"15","lastupdated":"2024-09-19"},
+  [
+    {"indicator":{"id":"DPANUSSPB","value":"Exchange rate"},"country":{"id":"USA","value":"United States"},"countryiso3code":"","date":"2020","value":1,"unit":"","obs_status":"","decimal":0},
+    {"indicator":{"id":"DPANUSSPB","value":"Exchange rate"},"country":{"id":"FR","value":"France"},"countryiso3code":"","date":"2020","value":2,"unit":"","obs_status":"","decimal":0},
+    {"indicator":{"id":"DPANUSSPB","value":"Exchange rate"},"country":{"id":"1W","value":"World"},"countryiso3code":"","date":"2020","value":3,"unit":"","obs_status":"","decimal":0},
+    {"indicator":{"id":"DPANUSSPB","value":"Exchange rate"},"country":{"id":"","value":"East Asia & Pacific (IDA total)"},"countryiso3code":"","date":"2020","value":4,"unit":"","obs_status":"","decimal":0}
+  ]
+]
